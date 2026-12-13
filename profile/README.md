@@ -29,40 +29,30 @@ We build and maintain **high-quality, open-source lists** of tools, extensions, 
   </tr>
   <tr>
     <td width="50%">
-      <h3><a href="https://github.com/ResourceChest/custom-gpts">custom-gpts</a></h3>
-      <p>Community-curated catalog of useful Custom GPTs with ratings.</p>
-      <a href="https://github.com/ResourceChest/custom-gpts/stargazers"><img src="https://img.shields.io/github/stars/ResourceChest/custom-gpts?style=flat-square&color=yellow" alt="Stars"></a>
-      <a href="https://github.com/ResourceChest/custom-gpts/commits"><img src="https://img.shields.io/github/last-commit/ResourceChest/custom-gpts?style=flat-square" alt="Last Commit"></a>
-    </td>
-    <td width="50%">
       <h3><a href="https://github.com/ResourceChest/dev-tools-no-signup">dev-tools-no-signup</a></h3>
       <p>Free developer tools that work instantly without an account.</p>
       <a href="https://github.com/ResourceChest/dev-tools-no-signup/stargazers"><img src="https://img.shields.io/github/stars/ResourceChest/dev-tools-no-signup?style=flat-square&color=yellow" alt="Stars"></a>
       <a href="https://github.com/ResourceChest/dev-tools-no-signup/commits"><img src="https://img.shields.io/github/last-commit/ResourceChest/dev-tools-no-signup?style=flat-square" alt="Last Commit"></a>
     </td>
-  </tr>
-  <tr>
     <td width="50%">
       <h3><a href="https://github.com/ResourceChest/finops-tools">finops-tools</a></h3>
       <p>Vendor-neutral tools for cloud cost optimization.</p>
       <a href="https://github.com/ResourceChest/finops-tools/stargazers"><img src="https://img.shields.io/github/stars/ResourceChest/finops-tools?style=flat-square&color=yellow" alt="Stars"></a>
       <a href="https://github.com/ResourceChest/finops-tools/commits"><img src="https://img.shields.io/github/last-commit/ResourceChest/finops-tools?style=flat-square" alt="Last Commit"></a>
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <h3><a href="https://github.com/ResourceChest/local-first-tools">local-first-tools</a></h3>
       <p>Local-first, offline-capable, privacy-respecting tools.</p>
       <a href="https://github.com/ResourceChest/local-first-tools/stargazers"><img src="https://img.shields.io/github/stars/ResourceChest/local-first-tools?style=flat-square&color=yellow" alt="Stars"></a>
       <a href="https://github.com/ResourceChest/local-first-tools/commits"><img src="https://img.shields.io/github/last-commit/ResourceChest/local-first-tools?style=flat-square" alt="Last Commit"></a>
     </td>
-  </tr>
-  <tr>
     <td width="50%">
       <h3><a href="https://github.com/ResourceChest/ai-llm-papers">ai-llm-papers</a></h3>
       <p>Foundational and frontier AI/LLM research papers reading list.</p>
       <a href="https://github.com/ResourceChest/ai-llm-papers/stargazers"><img src="https://img.shields.io/github/stars/ResourceChest/ai-llm-papers?style=flat-square&color=yellow" alt="Stars"></a>
       <a href="https://github.com/ResourceChest/ai-llm-papers/commits"><img src="https://img.shields.io/github/last-commit/ResourceChest/ai-llm-papers?style=flat-square" alt="Last Commit"></a>
-    </td>
-    <td width="50%">
     </td>
   </tr>
 </table>
